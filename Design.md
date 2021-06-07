@@ -17,13 +17,21 @@ Some Laps Objects
 Timer
 Delay
 Collider
+Comparator
+GetAndFire
+Operator
+ConsoleLog
+Keyboard Input
+Mouse Input
 Different Types Of Joints
 Connection Control (delay with enabled node?, isEnabled output)
-Values, Float, Vector3, Color, bool?, string, 
+Values, Float, Vector3, Color, bool?, string, layer, layermask, and list variants
 SmoothColor
 LapsBody
 LapsTransform
 Movement
+Position
+
 
 
 ```
