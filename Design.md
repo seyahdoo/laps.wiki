@@ -31,7 +31,8 @@ LapsBody
 LapsTransform
 Movement
 Position
-
+LuaComponent
+PythonComponent
 
 
 ```
