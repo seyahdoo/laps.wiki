@@ -1,3 +1,4 @@
+```
 there is laps behaviours derived from mono behaviour
 they have gizmos as their own icons
 one game object can only have one laps behaviour
@@ -17,5 +18,6 @@ Connection Control (delay with enabled node?, isEnabled output)
 Values, Float, Vector3, Color, bool?, string, 
 SmoothColor
 
+```
 
 
