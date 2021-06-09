@@ -1,9 +1,10 @@
 ```
 there is laps behaviours derived from mono behaviour
-they have gizmos as their own icons
+they have 1px transparent gizmos
+laps draws all laps component icons on scene view, according to unity 3d scene gizmos algorithm
 one game object can only have one laps behaviour
 on press s while a laps object is selected, all laps objects will go to logic edit mode, and they can be connected together with cables
-on press d while a laps object is selected, that laps object will go to edit mode, and can be edited with gizmos and stuff
+on press d while a laps object is selected, that laps object will go to edit mode, and can be edited with scene gui tools
 
 -------
 Some Needed Classes
