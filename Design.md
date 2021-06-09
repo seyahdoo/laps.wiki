@@ -33,7 +33,7 @@ Movement
 Position
 LuaComponent
 PythonComponent
-InnerConnection(Lets you make compound laps components that maid up with more than one component)
+CompoundLapsComponent(Lets you make compound laps components that maid up with more than one component)
 (if something has inner connection its child is hidden normally, if you select it, its childs will be visible.)
 
 
